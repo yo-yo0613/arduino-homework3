@@ -1,5 +1,3 @@
-// ESP8266 RGB LED 控制
-// by ChatGPT（GPT-5）
 #include <Arduino.h>
 
 const int RED_PIN = D2;
